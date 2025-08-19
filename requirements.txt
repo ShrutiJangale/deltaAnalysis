@@ -1,0 +1,7 @@
+django
+pillow
+pymongo
+pdf2image
+pandas
+openpyxl
+scikit-learn
